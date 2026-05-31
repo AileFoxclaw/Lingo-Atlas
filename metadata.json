@@ -1,0 +1,6 @@
+{
+  "name": "Language Map Library",
+  "description": "An interactive world map and multilingual vocabulary library for collecting, organizing, and autoplaying words and phrases in the background across multiple languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

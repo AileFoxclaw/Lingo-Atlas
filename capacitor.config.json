@@ -1,0 +1,6 @@
+{
+  "appId": "com.polyglot.maplibrary",
+  "appName": "Language Map Library",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
